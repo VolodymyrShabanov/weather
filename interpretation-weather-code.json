@@ -1,0 +1,142 @@
+[
+  {
+    "code": 0,
+    "description": "Clear sky",
+    "icon": "./icons/clear-sky.png"
+  },
+  {
+    "code": 1,
+    "description": "Mainly clear",
+    "icon": "./icons/mainly-clear.png"
+  },
+  {
+    "code": 2,
+    "description": "Partly cloudy",
+    "icon": "./icons/partly-cloudy.png"
+  },
+  {
+    "code": 3,
+    "description": "Overcast",
+    "icon": "./icons/overcast.png"
+  },
+  {
+    "code": 45,
+    "description": "Fog",
+    "icon": "./icons/fog.png"
+  },
+  {
+    "code": 48,
+    "description": "Depositing rime fog",
+    "icon": "./icons/depositing-rime-fog.png"
+  },
+  {
+    "code": 51,
+    "description": "Drizzle: Light",
+    "icon": "./icons/drizzle.png"
+  },
+  {
+    "code": 53,
+    "description": "Drizzle: Moderate",
+    "icon": "./icons/drizzle.png"
+  },
+  {
+    "code": 55,
+    "description": "Drizzle: Intensity",
+    "icon": "./icons/drizzle.png"
+  },
+  {
+    "code": 56,
+    "description": "Freezing Drizzle: Light",
+    "icon": "./icons/freezing-drizzle.png"
+  },
+  {
+    "code": 57,
+    "description": "Freezing Drizzle: Dense intensity",
+    "icon": "./icons/freezing-drizzle.png"
+  },
+  {
+    "code": 61,
+    "description": "Rain: Slight",
+    "icon": "./icons/rain-slight.png"
+  },
+  {
+    "code": 63,
+    "description": "Rain: Moderate",
+    "icon": "./icons/rain-moderate.png"
+  },
+  {
+    "code": 65,
+    "description": "Rain: Heavy intensity",
+    "icon": "./icons/rain-heavy-intensity.png"
+  },
+  {
+    "code": 66,
+    "description": "Freezing Rain: Light",
+    "icon": "./icons/freezing-rain-light.png"
+  },
+  {
+    "code": 67,
+    "description": "Freezing Rain: Heavy intensity",
+    "icon": "./icons/freezing-rain-heavy-intensity.png"
+  },
+  {
+    "code": 71,
+    "description": "Snow fall: Slight",
+    "icon": "./icons/snow-fall.png"
+  },
+  {
+    "code": 73,
+    "description": "Snow fall: Moderate",
+    "icon": "./icons/snow-fall.png"
+  },
+  {
+    "code": 75,
+    "description": "Snow fall: Heavy intensity",
+    "icon": "./icons/snow-fall.png"
+  },
+  {
+    "code": 77,
+    "description": "Snow grains",
+    "icon": "./icons/snow-fall.png"
+  },
+  {
+    "code": 80,
+    "description": "Rain showers: Slight",
+    "icon": "./icons/rain-showers.png"
+  },
+  {
+    "code": 81,
+    "description": "Rain showers: Moderate",
+    "icon": "./icons/rain-showers.png"
+  },
+  {
+    "code": 82,
+    "description": "Rain showers: Violent",
+    "icon": "./icons/rain-showers.png"
+  },
+  {
+    "code": 85,
+    "description": "Snow showers slight",
+    "icon": "./icons/snow-showers.png"
+  },
+  {
+    "code": 86,
+    "description": "Snow showers heavy",
+    "icon": "./icons/snow-showers.png"
+  },
+  {
+    "code": 95,
+    "description": "Thunderstorm: Slight or moderate",
+    "icon": "./icons/thunderstorm.png"
+  },
+  {
+    "code": 96,
+    "description": "Thunderstorm with slight and heavy hail",
+    "icon": "./icons/thunderstorm.png"
+  },
+  {
+    "code": 99,
+    "description": "Thunderstorm with slight and heavy hail",
+    "icon": "./icons/thunderstorm.png"
+  }
+]

@@ -1,0 +1,68 @@
+.container {
+    margin: 30px;
+    padding: 40px;
+    width: fit-content;
+    background-color: lightblue;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    box-shadow: 5px 5px 10px lightseagreen;
+}
+
+.city {
+    margin-bottom: 20px;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.weather-card {
+    width: 200px;
+    display: flex;
+    justify-content: space-between;
+    /* gap: 10px; */
+    
+}
+
+.weather-icon {
+    width: 50px;
+}
+
+.temperature {
+    font-size: 35px;
+}
+
+.separator {
+    margin-top: 10px;
+    height: 5px;
+    width: 100%;
+    border-radius: 5px;
+    box-shadow: 3px 3px 3px lightseagreen inset;
+}
+
+.wind-title {
+    margin-bottom: 5px;
+}
+
+.wind {
+    display: flex;
+    gap: 10px;
+}
+
+.wind-speed{
+    font-size: 20px;
+}
+
+.wind-speed-icon {
+    width: 20px;
+}
+
+.text{
+    font-family: Eskool-Regular;
+}
+
+@font-face {
+  font-family: Eskool-Regular;
+  src: url("./fonts/Eskool-Regular.ttf") format("truetype");
+}
